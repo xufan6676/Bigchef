@@ -1,0 +1,16 @@
+# Runtime logs
+*.log
+
+# Local environment files
+.env
+.env.*
+
+# Dependency/cache directories
+node_modules/
+.cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
